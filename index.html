@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101d22">
+    <meta name="description" content="A fictional demonstration of a searchable, responsive winners showcase.">
+    <title>Winners Showcase | Northline</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="demo-banner" role="note">
+      <span class="demo-banner__mark" aria-hidden="true">!</span>
+      <span><strong>Fictional demo only.</strong> Every person, award, amount, and location shown here is invented for demonstration—not a real or verified winner, payout, or testimonial.</span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Northline home">
+        <span class="brand__symbol" aria-hidden="true">N</span>
+        <span>NORTHLINE<span class="brand__sub">CAPITAL</span></span>
+      </a>
+      <div class="header-note"><span class="status-dot"></span> DEMONSTRATION EXPERIENCE</div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="eyebrow__line"></span> THE NORTHLINE SHOWCASE</p>
+          <h1 id="page-title">Big moments.<br><span>Made for possibility.</span></h1>
+          <p class="hero__intro">Explore a thoughtfully designed sample showcase of fictional award profiles from across the country.</p>
+          <a class="hero__link" href="#winners">Explore the showcase <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-art__ring hero-art__ring--outer"></div>
+          <div class="hero-art__ring hero-art__ring--inner"></div>
+          <div class="hero-art__sun"></div>
+          <div class="hero-art__coin"><span>N</span></div>
+          <div class="hero-art__spark hero-art__spark--one">✳</div>
+          <div class="hero-art__spark hero-art__spark--two">✦</div>
+          <div class="hero-art__label">A SAMPLE<br>OF WHAT'S<br>POSSIBLE</div>
+        </div>
+        <div class="hero__foot">
+          <span>FICTIONAL PROFILES</span>
+          <span class="hero__foot-rule"></span>
+          <span>50 STATES · 1,000 EXAMPLES</span>
+        </div>
+      </section>
+
+      <section class="showcase" id="winners" aria-labelledby="showcase-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow eyebrow--dark"><span class="eyebrow__line"></span> A LITTLE INSPIRATION</p>
+            <h2 id="showcase-title">The winners showcase</h2>
+            <p class="section-heading__sub">Browse sample profiles and award combinations. All records below are fictional examples.</p>
+          </div>
+          <div class="sample-stamp" aria-label="Fictional sample data">SAMPLE<br><span>·</span><br>DATA</div>
+        </div>
+
+        <div class="filters" aria-label="Search and filter fictional profiles">
+          <label class="search-field">
+            <span class="sr-only">Search by name or state</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+            <input id="search" type="search" placeholder="Search name or state..." autocomplete="off">
+          </label>
+          <label class="select-field">
+            <span class="sr-only">Filter by prize amount</span>
+            <select id="amount-filter">
+              <option value="all">Any award amount</option>
+              <option value="50-100">$50k – $100k</option>
+              <option value="100-250">$100k – $250k</option>
+              <option value="250-500">$250k – $500k</option>
+              <option value="500-1000">$500k – $1m</option>
+              <option value="1000-3000">$1m – $3m</option>
+            </select>
+          </label>
+          <label class="select-field">
+            <span class="sr-only">Filter by state</span>
+            <select id="state-filter"><option value="all">All states</option></select>
+          </label>
+          <label class="select-field">
+            <span class="sr-only">Filter by award category</span>
+            <select id="category-filter">
+              <option value="all">All award types</option>
+              <option value="cash">Cash award</option>
+              <option value="vehicle">Vehicle award</option>
+              <option value="combined">Cash + vehicle</option>
+            </select>
+          </label>
+          <button class="reset-button" id="reset-filters" type="button">Reset</button>
+        </div>
+
+        <div class="results-bar">
+          <p id="results-count" aria-live="polite">Loading fictional sample profiles…</p>
+          <span class="results-bar__note"><span class="results-bar__dot"></span> DEMONSTRATION DATA</span>
+        </div>
+
+        <div class="winner-grid" id="winner-grid" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span class="empty-state__icon" aria-hidden="true">⌕</span>
+          <h3>No matching sample profiles</h3>
+          <p>Try adjusting your search or filters.</p>
+          <button class="reset-button" id="empty-reset" type="button">Clear filters</button>
+        </div>
+        <nav class="pagination" id="pagination" aria-label="Showcase pages"></nav>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand brand--footer" href="#" aria-label="Northline home">
+        <span class="brand__symbol" aria-hidden="true">N</span>
+        <span>NORTHLINE<span class="brand__sub">CAPITAL</span></span>
+      </a>
+      <p>This experience contains fictional demonstration data only. It does not represent actual winners, awards, investment performance, or customer experiences.</p>
+      <span class="footer-tag">DESIGN DEMO · 2025</span>
+    </footer>
+  </body>
+</html>
